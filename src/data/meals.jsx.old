@@ -1,0 +1,311 @@
+export const MEALS_DATABASE = {
+  pranzo: [
+    // Pasta (6 ricette)
+    {
+      name: "Pasta al pomodoro e basilico (180g) + pane",
+      calories: 850,
+      protein: 28,
+      mainIngredient: "pasta",
+      ingredients: [
+        "pasta 180g",
+        "pomodoro 300g",
+        "basilico",
+        "olio EVO 30ml",
+        "pane 80g",
+      ],
+    },
+    {
+      name: "Pasta aglio olio peperoncino (180g) + verdure",
+      calories: 880,
+      protein: 26,
+      mainIngredient: "pasta",
+      ingredients: [
+        "pasta 180g",
+        "aglio",
+        "peperoncino",
+        "olio EVO 40ml",
+        "zucchine 150g",
+      ],
+    },
+    {
+      name: "Pasta al pesto (180g) + patate e fagiolini",
+      calories: 980,
+      protein: 32,
+      mainIngredient: "pasta",
+      ingredients: ["pasta 180g", "pesto 70g", "patate 150g", "fagiolini 120g"],
+    },
+    {
+      name: "Pasta carbonara (180g)",
+      calories: 980,
+      protein: 38,
+      mainIngredient: "pasta",
+      ingredients: ["pasta 180g", "guanciale 100g", "uova 3", "pecorino 50g"],
+    },
+    {
+      name: "Pasta amatriciana (180g)",
+      calories: 920,
+      protein: 30,
+      mainIngredient: "pasta",
+      ingredients: [
+        "pasta 180g",
+        "guanciale 80g",
+        "pomodoro 250g",
+        "pecorino 40g",
+      ],
+    },
+    {
+      name: "Pasta cacio e pepe (180g)",
+      calories: 900,
+      protein: 32,
+      mainIngredient: "pasta",
+      ingredients: ["pasta 180g", "pecorino 70g", "pepe nero", "insalata 100g"],
+    },
+
+    // Riso (4 ricette)
+    {
+      name: "Riso con zucchine e parmigiano (160g)",
+      calories: 920,
+      protein: 32,
+      mainIngredient: "riso",
+      ingredients: [
+        "riso 160g",
+        "zucchine 200g",
+        "parmigiano 50g",
+        "olio EVO 30ml",
+      ],
+    },
+    {
+      name: "Risotto ai carciofi (200g)",
+      calories: 950,
+      protein: 30,
+      mainIngredient: "riso",
+      ingredients: ["riso 180g", "carciofi 250g", "brodo", "parmigiano 40g"],
+    },
+    {
+      name: "Risotto allo zafferano (200g)",
+      calories: 1050,
+      protein: 45,
+      mainIngredient: "riso",
+      ingredients: ["riso 180g", "zafferano", "midollo", "ossibuco 150g"],
+    },
+    {
+      name: "Riso cantonese (180g)",
+      calories: 880,
+      protein: 28,
+      mainIngredient: "riso",
+      ingredients: ["riso 180g", "uova 2", "piselli 80g", "prosciutto 60g"],
+    },
+
+    // Pollo (3 ricette)
+    {
+      name: "Petto di pollo grigliato (250g) + riso + verdure",
+      calories: 850,
+      protein: 65,
+      mainIngredient: "pollo",
+      ingredients: ["pollo 250g", "riso 120g", "limone", "broccoli 150g"],
+    },
+    {
+      name: "Pollo al limone (250g) + patate (200g)",
+      calories: 920,
+      protein: 62,
+      mainIngredient: "pollo",
+      ingredients: ["pollo 250g", "limone", "patate 200g", "rosmarino"],
+    },
+    {
+      name: "Pollo alle olive (250g) + insalata",
+      calories: 880,
+      protein: 60,
+      mainIngredient: "pollo",
+      ingredients: ["pollo 250g", "olive 80g", "pomodorini 150g"],
+    },
+
+    // Pesce (4 ricette)
+    {
+      name: "Salmone al forno (220g) + patate (200g)",
+      calories: 900,
+      protein: 55,
+      mainIngredient: "salmone",
+      ingredients: ["salmone 220g", "patate 200g", "limone", "aneto"],
+    },
+    {
+      name: "Salmone in crosta (220g) + insalata",
+      calories: 950,
+      protein: 54,
+      mainIngredient: "salmone",
+      ingredients: ["salmone 220g", "pangrattato 50g", "insalata 150g"],
+    },
+    {
+      name: "Orata al cartoccio (250g) + patate",
+      calories: 880,
+      protein: 52,
+      mainIngredient: "orata",
+      ingredients: ["orata 250g", "patate 180g", "pomodorini 100g"],
+    },
+    {
+      name: "Branzino al forno (250g) + verdure",
+      calories: 850,
+      protein: 54,
+      mainIngredient: "branzino",
+      ingredients: ["branzino 250g", "zucchine 150g", "melanzane 150g"],
+    },
+
+    // Tacchino (2 ricette)
+    {
+      name: "Tacchino con verdure (280g) + riso",
+      calories: 880,
+      protein: 60,
+      mainIngredient: "tacchino",
+      ingredients: ["tacchino 280g", "peperoni 150g", "riso 100g"],
+    },
+    {
+      name: "Scaloppine di tacchino (280g) + purè",
+      calories: 920,
+      protein: 58,
+      mainIngredient: "tacchino",
+      ingredients: ["tacchino 280g", "farina", "patate 200g"],
+    },
+
+    // Manzo (2 ricette)
+    {
+      name: "Bistecca di manzo (250g) + insalata + pane",
+      calories: 920,
+      protein: 65,
+      mainIngredient: "manzo",
+      ingredients: ["manzo 250g", "rucola 80g", "pane 80g"],
+    },
+    {
+      name: "Hamburger di manzo (250g) + patate",
+      calories: 950,
+      protein: 62,
+      mainIngredient: "manzo",
+      ingredients: ["manzo 250g", "pane 80g", "patate 150g"],
+    },
+
+    // Uova (2 ricette)
+    {
+      name: "Frittata con spinaci (4 uova) + pane",
+      calories: 850,
+      protein: 48,
+      mainIngredient: "uova",
+      ingredients: ["uova 4", "spinaci 200g", "parmigiano 40g", "pane 80g"],
+    },
+    {
+      name: "Uova in camicia (3) + avocado + pane",
+      calories: 880,
+      protein: 35,
+      mainIngredient: "uova",
+      ingredients: ["uova 3", "avocado 150g", "pane 100g"],
+    },
+
+    // Legumi (2 ricette)
+    {
+      name: "Pasta e fagioli (200g)",
+      calories: 920,
+      protein: 32,
+      mainIngredient: "legumi",
+      ingredients: ["pasta 100g", "fagioli 200g", "pomodoro 150g"],
+    },
+    {
+      name: "Zuppa di lenticchie (400g) + pane",
+      calories: 850,
+      protein: 35,
+      mainIngredient: "legumi",
+      ingredients: ["lenticchie 250g", "carote 100g", "pane 100g"],
+    },
+  ],
+
+  cena: [
+    // Pollo (4 ricette)
+    {
+      name: "Pollo al curry (250g) + riso + naan",
+      calories: 1100,
+      protein: 60,
+      mainIngredient: "pollo",
+      ingredients: ["pollo 250g", "riso 150g", "curry", "naan 80g"],
+    },
+    {
+      name: "Pollo arrosto (300g) + patate + verdure",
+      calories: 1050,
+      protein: 65,
+      mainIngredient: "pollo",
+      ingredients: ["pollo 300g", "patate 250g", "carote 150g"],
+    },
+    {
+      name: "Pollo alla cacciatora (280g) + polenta",
+      calories: 1080,
+      protein: 62,
+      mainIngredient: "pollo",
+      ingredients: ["pollo 280g", "pomodoro 200g", "polenta 180g"],
+    },
+    {
+      name: "Pollo con verdure grigliate (300g) + pane",
+      calories: 950,
+      protein: 62,
+      mainIngredient: "pollo",
+      ingredients: ["pollo 300g", "melanzane 200g", "pane 100g"],
+    },
+
+    // Salmone (3 ricette)
+    {
+      name: "Salmone (250g) + patate + insalata",
+      calories: 1150,
+      protein: 58,
+      mainIngredient: "salmone",
+      ingredients: ["salmone 250g", "patate 250g", "insalata 100g"],
+    },
+    {
+      name: "Salmone teriyaki (250g) + riso + edamame",
+      calories: 1100,
+      protein: 60,
+      mainIngredient: "salmone",
+      ingredients: ["salmone 250g", "riso 150g", "edamame 100g"],
+    },
+    {
+      name: "Salmone affumicato (200g) + pasta + panna",
+      calories: 1150,
+      protein: 52,
+      mainIngredient: "salmone",
+      ingredients: ["salmone 200g", "pasta 150g", "panna 100ml"],
+    },
+
+    // Manzo (3 ricette)
+    {
+      name: "Tagliata di manzo (300g) + patate + rucola",
+      calories: 1200,
+      protein: 70,
+      mainIngredient: "manzo",
+      ingredients: ["manzo 300g", "patate 200g", "rucola 100g"],
+    },
+    {
+      name: "Stracotto di manzo (280g) + polenta",
+      calories: 1150,
+      protein: 65,
+      mainIngredient: "manzo",
+      ingredients: ["manzo 280g", "polenta 180g", "carote 100g"],
+    },
+    {
+      name: "Costata di manzo (320g) + insalata + patate",
+      calories: 1250,
+      protein: 72,
+      mainIngredient: "manzo",
+      ingredients: ["manzo 320g", "patate 180g", "insalata 100g"],
+    },
+
+    // Altri piatti...
+    {
+      name: "Arrosto di tacchino (320g) + patate + verdure",
+      calories: 1080,
+      protein: 68,
+      mainIngredient: "tacchino",
+      ingredients: ["tacchino 320g", "patate 200g", "carote 150g"],
+    },
+    {
+      name: "Pizza margherita + insalata",
+      calories: 1200,
+      protein: 45,
+      mainIngredient: "pizza",
+      ingredients: ["pizza 350g", "mozzarella 150g", "insalata 100g"],
+    },
+    // ... aggiungi tutte le altre ricette dalla lista precedente
+  ],
+};
